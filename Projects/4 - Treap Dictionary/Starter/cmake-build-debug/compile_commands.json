@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/Users/rwkramer/School/Courses/3700.course/Projects/TreapDictionary/Starter/cmake-build-debug",
+  "command": "/usr/bin/c++   -g -std=gnu++14 -arch arm64 -fcolor-diagnostics -o CMakeFiles/Solution.dir/main.cpp.o -c /Users/rwkramer/School/Courses/3700.course/Projects/TreapDictionary/Starter/main.cpp",
+  "file": "/Users/rwkramer/School/Courses/3700.course/Projects/TreapDictionary/Starter/main.cpp",
+  "output": "CMakeFiles/Solution.dir/main.cpp.o"
+},
+{
+  "directory": "/Users/rwkramer/School/Courses/3700.course/Projects/TreapDictionary/Starter/cmake-build-debug",
+  "command": "/usr/bin/c++   -g -std=gnu++14 -arch arm64 -fcolor-diagnostics -o CMakeFiles/Solution.dir/sampler.cpp.o -c /Users/rwkramer/School/Courses/3700.course/Projects/TreapDictionary/Starter/sampler.cpp",
+  "file": "/Users/rwkramer/School/Courses/3700.course/Projects/TreapDictionary/Starter/sampler.cpp",
+  "output": "CMakeFiles/Solution.dir/sampler.cpp.o"
+}
+]
